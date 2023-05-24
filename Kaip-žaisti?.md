@@ -17,3 +17,5 @@ Tetrį nėra sudėtinga suprasti kaip žaisti - atsitiktinai parinktos figūrėl
 ,,3 gyvybių” rėžimas. Kuom šis rėžimas skiriasi nuo standartinio, tai kad kai standartiniame rėžime kai pralaimima, žaidimas pasibaigia. ,,3 gyvybių” rėžime prarandama gyvybė, o kai prarandamos visos trys – tik tada žaidimas pasibaigia.
 
 ,,Be pabaigos” rėžimas. Kuom šis režimas skiriasi nuo ,,3 gyvybių” rėžimo, tai kad turime begalybę gyvybių.
+
+![Untitled video - Made with Clipchamp](https://github.com/OpelShniopel/Tetris/assets/111006315/be27c13d-11c4-4a53-9d91-de31a58bc4a3)
