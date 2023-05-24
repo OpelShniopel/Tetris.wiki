@@ -9,3 +9,5 @@
 **Galimybė saugoti ir atnaujinti savo geriausius rezultatus:** žaidimas leidžia išsaugoti jūsų geriausius rezultatus, kad galėtumėte stebėti savo pažangą ir siekti naujų rekordų.
 
 **Keletas žaidimo režimų: žaidime yra trys režimai:** "trijų gyvybių" režimas, kuriame turite tik tris gyvybes; "paprastas" režimas, kuriame galite žaisti be jokių apribojimų; ir "be pabaigos" režimas, kuris tęsiasi tol, kol nusprendžiate jį baigti.
+
+![Untitled video - Made with Clipchamp (3)](https://github.com/OpelShniopel/Tetris/assets/111006315/7e16b158-08db-4fad-994d-e18e52dcc949)
