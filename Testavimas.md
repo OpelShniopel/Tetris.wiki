@@ -92,6 +92,6 @@ Taškai atlikus testus skaičiuojami teisingai.
 
 Be abejo neužpildžius nei vienos eilutės taškai negaunami.
 
-
+# Išvada
 
 Visi šie testai buvo atlikti, ir jų metu buvo tiriamas žaidimo funkcionalumas. Galime teigti, jog programa veikia be klaidų, kadangi jų neužtikome, bei viską ką testavome grąžino teigiamą rezultatą.
