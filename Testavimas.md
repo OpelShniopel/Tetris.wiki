@@ -58,3 +58,16 @@ Greičiui neleidžiama būti mažesniam, nei 0,05f visuose režimuose.
 
 Sunkumai veikia kaip ir tikėtasi.
 
+# Rezultatų saugojimo testai
+
+Ar geriausi rezultatai teisingai išsaugomi:
+
+Rezultatai išsaugomi teisingai pagal aukščiausią surinktą taškų skaičių.
+
+Ar rezultatai atnaujinami, kai pasiekiamas naujas rekordas:
+
+Rezultatai yra atnaujinami pagerinus praeitą geriausią taškų skaičių ir išsaugomi.
+
+Ar rezultatai yra saugomi tarp skirtingų žaidimo sesijų:
+
+Rezultatai saugomi atskirai visuose sesijose. Standartiniame režime, trijų gyvybių režime ir begaliniame režime, taip pat visuose šių režimu sunkumuose: lengvame, vidutiniame ir sunkiame.
