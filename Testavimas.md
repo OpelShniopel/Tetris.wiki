@@ -71,3 +71,27 @@ Rezultatai yra atnaujinami pagerinus praeitą geriausią taškų skaičių ir i�
 Ar rezultatai yra saugomi tarp skirtingų žaidimo sesijų:
 
 Rezultatai saugomi atskirai visuose sesijose. Standartiniame režime, trijų gyvybių režime ir begaliniame režime, taip pat visuose šių režimu sunkumuose: lengvame, vidutiniame ir sunkiame.
+
+# Taškų sistemos testai
+
+Ar taškai teisingai skaičiuojami, kai užpildoma eilutė:
+
+Kai užpildoma eilutė taškai skaičiuojami teisingai. Užpildžius viena eilutę kiekviena karta yra pridedama po 40 taškų.
+
+Ar taškai teisingai skaičiuojami, kai užpildomos kelios eilutės iš karto:
+
+Užpildžius kelias eilutes iš karto taškai turi būti skaičiuojami taip:
+
+2 eilutės - 100 taškų.
+
+3 eilutės - 300 taškų.
+
+4 eilutės - 1200 taškų.
+
+Taškai atlikus testus skaičiuojami teisingai.
+
+Be abejo neužpildžius nei vienos eilutės taškai negaunami.
+
+
+
+Visi šie testai buvo atlikti, ir jų metu buvo tiriamas žaidimo funkcionalumas. Galime teigti, jog programa veikia be klaidų, kadangi jų neužtikome, bei viską ką testavome grąžino teigiamą rezultatą.
