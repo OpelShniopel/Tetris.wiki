@@ -76,7 +76,7 @@ Rezultatai saugomi atskirai visuose sesijose. Standartiniame režime, trijų gyv
 
 Ar taškai teisingai skaičiuojami, kai užpildoma eilutė:
 
-Kai užpildoma eilutė taškai skaičiuojami teisingai. Užpildžius viena eilutę kiekviena karta yra pridedama po 40 taškų.
+Užpildžius viena eilutę kiekviena karta yra pridedama po 40 taškų.
 
 Ar taškai teisingai skaičiuojami, kai užpildomos kelios eilutės iš karto:
 
