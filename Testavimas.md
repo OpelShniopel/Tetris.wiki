@@ -1,0 +1,40 @@
+# Trijų gyvybių režimo testavimas
+Šio testo metu bus tikrinama ar šis režimas tinkamai veikia, t.y. ar gyvybės atitinkamai mažėja po kiekvieno pilnos lentelės pripildymo. Prisipildžius visai lentelei, pirmiausia yra atimama ekrane matoma širdelės dalis (trečdalis). Širdelė – žaidėjo gyvybių indikatorius. Suklydus darsyk, jau matoma likusi tik trečdalis širdelės, kas reiškia, jog liko paskutinis bandymas. Suklydus paskutinįjį kartą, širdelė tampa juoda ir ekrane atsiranda ekranas su žinute: „Žaidimas baigtas“. Šis režimas veikia tinkamai, klaidų neatsirado, gyvybių sistema veikia tinkamai, pauzė veikia, grįžimas į meniu po pralaimėjimo taip pat veikia.
+
+# Begalinio režimo testavimas
+Atlikus šio rėžimo testą, įvertinta, kad per nustatytą laiko tarpą žaidimas tęsiasi, o pralaimėjimas negalimas (užpildžius figūrėlėmis žaidimo lauką iki pat viršaus ekranas išsivalo ir žaidimas tęsiasi).
+
+# Standartiniso režimo testavimas
+Šio testo metu bus tikrinama ar programa veikia tinkamai, tai yra ar sukuriama žaidimo lenta tinkamoje vietoje, tinkamo dydžio, sukuriamos figūrėlės. Šį testą atlikome paleisdami standartinį rėžimą ir bandydami figūrėles judinti kaip turėtų judėti teoriškai, tai yra figūros neišeina iš lentos ribų. Šį testas buvo įvykdytas sėkmingai.
+
+# Muzikos veikimo testavimas
+Mūsų žaidimas yra papildytas ne viena muzika. Kiekvienas režimas turi savo atitinkamą muziką. Pagrindinis meniu taip pat turi savo atskirą muziką. Pradėjus kokį nors režimą, pagrindinė muzika išsijungia, ir yra įjungiama atitinkama režimo muzika. Visų režimų muzika veikia atitinkamai. Grįžus atgal į pagrindinį meniu, režimo muzika yra sustabdoma ir grojama pagrindinė muzika. Taip pat, žaidėjui pralaimėjus standartiniame ir begaliniame režimuose yra grojamas dar vienas garso efektas, kuris išsijungia pasibaigus jam ar grįžus atgal į pagrindinį meniu.
+
+# Judėjimo testas
+Šis testas patikrina „Tetrio“ figūrėlių elgseną. Ar kai atliekamas judėjimas figūra juda kaip tikimasi. Ar figūrai neleidžiama judėti už lentos ribų.
+
+Pauspaudus šiuos klavišus figurėlės turi reguoti taip:
+
+q - figurėlė sukasi į kairę 90 laipsnių
+
+e - figurėlė sukasi į dešinę 90 laipsnių
+
+Figūrėliai esant prie pat lentos ribos, ją sukant ji neišlenda už lentos ribų.
+
+a - figūrėlė juda į kairę
+
+d - figūrėlė juda į dešinę
+
+Figurėliai pasiekus lentos ribas neleidžiama už jų išeiti.
+
+# Žaidimo pabaigos testas
+Testuojama ar žaidimas baigiasi, kai figūros pasiekia lentos viršų.
+
+Pasiekus žaidimo viršų su tetrio figūrėlemis: žaidimas baigiasi standartiniame režime, gyvybių režime prarandama viena gyvybė, begaliniame režime, kaip ir minėta žaidimo pabaiga negalima.
+
+# Lygio progresijos testas
+Šis testas patikrina ar teisingai veikia lygio atnaujinimas.
+
+Lygis priklauso nuo išvalytų linijų skaičiaus. Jei iš valytų linijų skaičius viršija arba lygus dešimt bus pasiektas pirmas lygis. Formulė lygiui skaičiuoti: išvalytos linijos / 10 = lygis
+
+Lygio atnaujinimas pagal išvalytų linijų skaičių veikia teisingai.
