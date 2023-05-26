@@ -72,6 +72,8 @@ Ar rezultatai yra saugomi tarp skirtingų žaidimo sesijų:
 
 Rezultatai saugomi atskirai visuose sesijose. Standartiniame režime, trijų gyvybių režime ir begaliniame režime, taip pat visuose šių režimu sunkumuose: lengvame, vidutiniame ir sunkiame.
 
+Rezultatai saugomi kaip ir tikėtasi.
+
 # Taškų sistemos testai
 
 Ar taškai teisingai skaičiuojami, kai užpildoma eilutė:
