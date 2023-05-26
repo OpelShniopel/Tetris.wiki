@@ -1,10 +1,10 @@
 # Trijų gyvybių režimo testavimas
-Šio testo metu bus tikrinama ar šis režimas tinkamai veikia, t.y. ar gyvybės atitinkamai mažėja po kiekvieno pilnos lentelės pripildymo. Prisipildžius visai lentelei, pirmiausia yra atimama ekrane matoma širdelės dalis (trečdalis). Širdelė – žaidėjo gyvybių indikatorius. Suklydus darsyk, jau matoma likusi tik trečdalis širdelės, kas reiškia, jog liko paskutinis bandymas. Suklydus paskutinįjį kartą, širdelė tampa juoda ir ekrane atsiranda ekranas su žinute: „Žaidimas baigtas“. Šis režimas veikia tinkamai, klaidų neatsirado, gyvybių sistema veikia tinkamai, pauzė veikia, grįžimas į meniu po pralaimėjimo taip pat veikia.
+Šio testo metu bus tikrinama ar šis režimas tinkamai veikia, t.y. ar gyvybės atitinkamai mažėja po kiekvieno pilnos lentelės pripildymo. Prisipildžius visai lentelei, pirmiausia yra atimama ekrane matoma širdelės dalis (trečdalis). Širdelė – žaidėjo gyvybių indikatorius. Suklydus dar syk, jau matoma likusi tik trečdalis širdelės, kas reiškia, jog liko paskutinis bandymas. Suklydus paskutinįjį kartą, širdelė tampa juoda ir ekrane atsiranda ekranas su žinute: „Žaidimas baigtas“. Šis režimas veikia tinkamai, klaidų neatsirado, gyvybių sistema veikia tinkamai, pauzė veikia, grįžimas į meniu po pralaimėjimo taip pat veikia.
 
 # Begalinio režimo testavimas
 Atlikus šio rėžimo testą, įvertinta, kad per nustatytą laiko tarpą žaidimas tęsiasi, o pralaimėjimas negalimas (užpildžius figūrėlėmis žaidimo lauką iki pat viršaus ekranas išsivalo ir žaidimas tęsiasi).
 
-# Standartiniso režimo testavimas
+# Standartinio režimo testavimas
 Šio testo metu bus tikrinama ar programa veikia tinkamai, tai yra ar sukuriama žaidimo lenta tinkamoje vietoje, tinkamo dydžio, sukuriamos figūrėlės. Šį testą atlikome paleisdami standartinį rėžimą ir bandydami figūrėles judinti kaip turėtų judėti teoriškai, tai yra figūros neišeina iš lentos ribų. Šį testas buvo įvykdytas sėkmingai.
 
 # Muzikos veikimo testavimas
@@ -13,11 +13,11 @@ Mūsų žaidimas yra papildytas ne viena muzika. Kiekvienas režimas turi savo a
 # Judėjimo testas
 Šis testas patikrina „Tetrio“ figūrėlių elgseną. Ar kai atliekamas judėjimas figūra juda kaip tikimasi. Ar figūrai neleidžiama judėti už lentos ribų.
 
-Pauspaudus šiuos klavišus figurėlės turi reguoti taip:
+Paspaudus šiuos klavišus figūrėlės turi reaguoti taip:
 
-q - figurėlė sukasi į kairę 90 laipsnių
+q - figūrėlė sukasi į kairę 90 laipsnių
 
-e - figurėlė sukasi į dešinę 90 laipsnių
+e - figūrėlė sukasi į dešinę 90 laipsnių
 
 Figūrėliai esant prie pat lentos ribos, ją sukant ji neišlenda už lentos ribų.
 
@@ -25,12 +25,16 @@ a - figūrėlė juda į kairę
 
 d - figūrėlė juda į dešinę
 
-Figurėliai pasiekus lentos ribas neleidžiama už jų išeiti.
+Figūrėliai pasiekus lentos ribas neleidžiama už jų išeiti.
+
+Viskas veikia kaip ir tikėtasi.
 
 # Žaidimo pabaigos testas
 Testuojama ar žaidimas baigiasi, kai figūros pasiekia lentos viršų.
 
-Pasiekus žaidimo viršų su tetrio figūrėlemis: žaidimas baigiasi standartiniame režime, gyvybių režime prarandama viena gyvybė, begaliniame režime, kaip ir minėta žaidimo pabaiga negalima.
+Pasiekus žaidimo viršų su "Tetrio" figūrėlemis: žaidimas baigiasi standartiniame režime, gyvybių režime prarandama viena gyvybė, begaliniame režime, kaip ir minėta žaidimo pabaiga negalima.
+
+Viskas veikia kaip ir tikėtasi.
 
 # Lygio progresijos testas
 Šis testas patikrina ar teisingai veikia lygio atnaujinimas.
@@ -38,3 +42,19 @@ Pasiekus žaidimo viršų su tetrio figūrėlemis: žaidimas baigiasi standartin
 Lygis priklauso nuo išvalytų linijų skaičiaus. Jei iš valytų linijų skaičius viršija arba lygus dešimt bus pasiektas pirmas lygis. Formulė lygiui skaičiuoti: išvalytos linijos / 10 = lygis
 
 Lygio atnaujinimas pagal išvalytų linijų skaičių veikia teisingai.
+
+# Sunkumo lygių testai
+Šis testas parodo ar žaidimas prasideda nustatytų sunkumo lygiu ir sunkumas didėja pagal išvalytų linijų skaičių.
+
+Sunkumai ir jų sunkumo didėjimas:
+
+Lengvas - pradinis greitis turi būti 1f. Greitis didinamas naudojant tokia formulę: pradinis greitis - (0.05f * išvalytos linijos) = dabartinis greitis.
+
+Vidutinis - pradinis greitis turi būti 0.6f. Greitis didinamas naudojant tokia formulę: pradinis greitis - (0.05f * išvalytos linijos) = dabartinis greitis.
+
+Sunkus - pradinis greitis turi būti 0.2f. Greitis didinamas naudojant tokia formulę: pradinis greitis - (0.05f * išvalytos linijos) = dabartinis greitis.
+
+Greičiui neleidžiama būti mažesniam, nei 0,05f visuose režimuose.
+
+Sunkumai veikia kaip ir tikėtasi.
+
